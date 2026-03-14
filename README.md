@@ -1,4 +1,4 @@
-# La-innovaci-n-es-una-herramienta
+# La-innovacion es una herramienta
 Hablamos sobre las ventajas de innovar
 <!DOCTYPE html>
 <html lang="es">
